@@ -30,19 +30,19 @@ Outside of coding, my strengths are adaptability, willingness to learn, problem-
 ### Languages & Markup
  
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html&theme=dark" alt="languages" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,php,html&theme=dark" alt="languages" />
 </p>
  
-**Programming:**  `C++` · `Python` alt='currently learning' · `Java` · `PHP`
+**Programming:**  `C++` · `Python (currently learning)` · `Java` · `PHP`
 **Markup:** `HTML5`
  
 ### IDEs & Developer Tools
  
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,idea,git,github&theme=dark" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="tools" />
 </p>
  
-`Code::Blocks` · `Visual Studio Code` · `IntelliJ IDEA` · `Git` · `GitHub`
+`Visual Studio Code`  · `Git` · `GitHub`
  
 ### Technical Foundations
  
